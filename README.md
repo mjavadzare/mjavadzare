@@ -7,7 +7,7 @@ MSc in Computer Science (*Soft Computing & AI*) @ **University of Tehran**
 
 <p>
   <a href="https://mjavadzare.github.io/"><img src="https://img.shields.io/badge/Website-mjavadzare.github.io-408A71?style=for-the-badge&logo=githubpages&logoColor=B0E4CC&labelColor=091413" alt="Website" /></a>
-  <a href="https://mjavadzare.github.io/Main_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-285A48?style=for-the-badge&logo=adobeacrobatreader&logoColor=B0E4CC&labelColor=091413" alt="CV" /></a>
+  <a href="https://mjavadzare.github.io/Mohammad-Javad-Zare-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-285A48?style=for-the-badge&logo=adobeacrobatreader&logoColor=B0E4CC&labelColor=091413" alt="CV" /></a>
   <a href="https://www.linkedin.com/in/mohammad-javad-zare/"><img src="https://img.shields.io/badge/LinkedIn-Connect-285A48?style=for-the-badge&logo=linkedin&logoColor=B0E4CC&labelColor=091413" alt="LinkedIn" /></a>
   <a href="mailto:mjz589.2018@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-408A71?style=for-the-badge&logo=gmail&logoColor=B0E4CC&labelColor=091413" alt="Email" /></a>
 </p>
